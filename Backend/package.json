@@ -1,0 +1,30 @@
+{
+  "name": "gulabi-chori-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "create-admin": "node --env-file-if-exists=.env scripts/create-admin.js",
+    "migrate": "knex --knexfile knexfile.mjs migrate:latest",
+    "migrate:make": "knex --knexfile knexfile.mjs migrate:make",
+    "migrate:status": "knex --knexfile knexfile.mjs migrate:list",
+    "migrate:rollback": "knex --knexfile knexfile.mjs migrate:rollback"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "knex": "^3.3.0",
+    "mysql2": "^3.27.0"
+  }
+}

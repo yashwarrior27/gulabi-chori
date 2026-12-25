@@ -1,0 +1,30 @@
+/* React-only controls. Original layout rules remain in globals.css. */
+.menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  border: 0;
+  background: rgb(0 0 0 / 25%);
+}
+.preview-notice {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1060;
+  max-width: min(420px, calc(100vw - 40px));
+  padding: 16px;
+  border: 1px solid #bf555f;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 20px #0002;
+}
+.preview-notice button {
+  margin-left: 12px;
+  border: 0;
+  background: transparent;
+  color: #bf555f;
+  font-size: 22px;
+}
+@media (min-width: 992px) {
+  .menu-backdrop { display: none; }
+}

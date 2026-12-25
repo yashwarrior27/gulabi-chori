@@ -1,0 +1,229 @@
+{
+  "checks": [
+    {
+      "label": "mobile menu opens",
+      "passed": true
+    },
+    {
+      "label": "navigation closes menu and opens products",
+      "passed": true
+    },
+    {
+      "label": "products delete dialog opens",
+      "passed": true
+    },
+    {
+      "label": "products cancel keeps item",
+      "passed": true
+    },
+    {
+      "label": "products confirm removes selected item",
+      "passed": true
+    },
+    {
+      "label": "collection delete dialog opens",
+      "passed": true
+    },
+    {
+      "label": "collection cancel keeps item",
+      "passed": true
+    },
+    {
+      "label": "collection confirm removes selected item",
+      "passed": true
+    },
+    {
+      "label": "testimonials delete dialog opens",
+      "passed": true
+    },
+    {
+      "label": "testimonials cancel keeps item",
+      "passed": true
+    },
+    {
+      "label": "testimonials confirm removes selected item",
+      "passed": true
+    },
+    {
+      "label": "gallery delete dialog opens",
+      "passed": true
+    },
+    {
+      "label": "gallery cancel keeps item",
+      "passed": true
+    },
+    {
+      "label": "gallery confirm removes selected item",
+      "passed": true
+    },
+    {
+      "label": "product details opens",
+      "passed": true
+    },
+    {
+      "label": "Escape closes details",
+      "passed": true
+    },
+    {
+      "label": "gallery preview opens",
+      "passed": true
+    },
+    {
+      "label": "gallery next changes image",
+      "passed": true
+    },
+    {
+      "label": "gallery previous restores image",
+      "passed": true
+    },
+    {
+      "label": "gallery upload adds image",
+      "passed": true
+    },
+    {
+      "label": "add-product upload previews image",
+      "passed": true
+    },
+    {
+      "label": "add-product save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "add-product labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "edit-product upload previews image",
+      "passed": true
+    },
+    {
+      "label": "edit-product save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "edit-product labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "add-collection upload previews image",
+      "passed": true
+    },
+    {
+      "label": "add-collection save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "add-collection labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "edit-collection upload previews image",
+      "passed": true
+    },
+    {
+      "label": "edit-collection save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "edit-collection labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "add-testimonials upload previews image",
+      "passed": true
+    },
+    {
+      "label": "add-testimonials save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "add-testimonials labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "edit-testimonials upload previews image",
+      "passed": true
+    },
+    {
+      "label": "edit-testimonials save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "edit-testimonials labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "profile upload previews image",
+      "passed": true
+    },
+    {
+      "label": "profile save provides frontend notice",
+      "passed": true
+    },
+    {
+      "label": "profile labels have unique targets",
+      "passed": true
+    },
+    {
+      "label": "demo sign in navigates home",
+      "passed": true
+    },
+    {
+      "label": "logout opens login",
+      "passed": true
+    },
+    {
+      "label": "index legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "products legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "collection legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "gallery legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "testimonials legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "profile legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "login legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "add-product legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "edit-product legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "add-collection legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "edit-collection legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "add-testimonials legacy URL redirects",
+      "passed": true
+    },
+    {
+      "label": "edit-testimonials legacy URL redirects",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

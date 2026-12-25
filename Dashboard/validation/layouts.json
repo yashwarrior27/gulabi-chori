@@ -1,0 +1,5045 @@
+{
+  "results": [
+    {
+      "page": "index",
+      "width": 1440,
+      "original": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 145.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 250,
+            "height": 145.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 145.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 250,
+            "height": 145.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "products",
+      "width": 1440,
+      "original": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1307416
+      }
+    },
+    {
+      "page": "collection",
+      "width": 1440,
+      "original": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1307416
+      }
+    },
+    {
+      "page": "gallery",
+      "width": 1440,
+      "original": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 798,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 351.21875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 351.21875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 798,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 351.21875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 351.21875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "testimonials",
+      "width": 1440,
+      "original": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 792,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1307416
+      }
+    },
+    {
+      "page": "profile",
+      "width": 1440,
+      "original": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 408,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 341.328125,
+            "height": 408,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 408,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 341.328125,
+            "height": 408,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "login",
+      "width": 1440,
+      "original": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 1002,
+            "y": 485,
+            "width": 352,
+            "height": 32,
+            "font": "\"Playfair Display\", serif",
+            "size": "32px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 988,
+            "y": 314.625,
+            "width": 380,
+            "height": 505.375,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 1002,
+            "y": 485,
+            "width": 352,
+            "height": 32,
+            "font": "\"Playfair Display\", serif",
+            "size": "32px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 988,
+            "y": 314.625,
+            "width": 380,
+            "height": 505.375,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "add-product",
+      "width": 1440,
+      "original": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 701.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 847,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 701.328125,
+            "height": 779,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 701.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 847,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 701.328125,
+            "height": 779,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1423408
+      }
+    },
+    {
+      "page": "edit-product",
+      "width": 1440,
+      "original": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 701.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 847,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 701.328125,
+            "height": 779,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 701.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1064,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1064,
+            "height": 847,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 701.328125,
+            "height": 779,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1423408
+      }
+    },
+    {
+      "page": "add-collection",
+      "width": 1440,
+      "original": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 484,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 416,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 484,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 416,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "edit-collection",
+      "width": 1440,
+      "original": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 484,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 416,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 484,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 416,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "add-testimonials",
+      "width": 1440,
+      "original": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 399.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 331.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 399.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 331.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "edit-testimonials",
+      "width": 1440,
+      "original": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 399.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 331.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 334,
+            "y": 34,
+            "width": 706.65625,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 334,
+            "y": 24,
+            "width": 1072,
+            "height": 89,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 1072,
+            "height": 399.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": 10,
+            "y": 10,
+            "width": 300,
+            "height": 880,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 334,
+            "y": 137,
+            "width": 706.65625,
+            "height": 331.453125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 1296000
+      }
+    },
+    {
+      "page": "index",
+      "width": 768,
+      "original": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 106,
+            "width": 740,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 169,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 197,
+            "width": 740,
+            "height": 113.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 197,
+            "width": 167,
+            "height": 113.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 106,
+            "width": 740,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 169,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 197,
+            "width": 740,
+            "height": 113.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 197,
+            "width": 167,
+            "height": 113.171875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "products",
+      "width": 768,
+      "original": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 744040
+      }
+    },
+    {
+      "page": "collection",
+      "width": 768,
+      "original": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 744040
+      }
+    },
+    {
+      "page": "gallery",
+      "width": 768,
+      "original": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 740,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 740,
+            "height": 235.125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 740,
+            "height": 235.125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 740,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 740,
+            "height": 235.125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 740,
+            "height": 235.125,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "testimonials",
+      "width": 768,
+      "original": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 108,
+            "width": 732,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 171,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 199,
+            "width": 732,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 744040
+      }
+    },
+    {
+      "page": "profile",
+      "width": 768,
+      "original": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 388,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 230.65625,
+            "height": 388,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 388,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 230.65625,
+            "height": 388,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "login",
+      "width": 768,
+      "original": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 208,
+            "y": 367.6875,
+            "width": 352,
+            "height": 32,
+            "font": "\"Playfair Display\", serif",
+            "size": "32px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 194,
+            "y": 197.3125,
+            "width": 380,
+            "height": 505.375,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 208,
+            "y": 367.6875,
+            "width": 352,
+            "height": 32,
+            "font": "\"Playfair Display\", serif",
+            "size": "32px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 194,
+            "y": 197.3125,
+            "width": 380,
+            "height": 505.375,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "add-product",
+      "width": 768,
+      "original": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 480,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 732,
+            "height": 848,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 480,
+            "height": 780,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 480,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 732,
+            "height": 848,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 480,
+            "height": 780,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 741000
+      }
+    },
+    {
+      "page": "edit-product",
+      "width": 768,
+      "original": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 480,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 732,
+            "height": 848,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 480,
+            "height": 780,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 480,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 732,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 732,
+            "height": 848,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -760,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 480,
+            "height": 780,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 741000
+      }
+    },
+    {
+      "page": "add-collection",
+      "width": 768,
+      "original": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 464,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 396,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 464,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 396,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "edit-collection",
+      "width": 768,
+      "original": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 464,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 396,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 464,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 396,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "add-testimonials",
+      "width": 768,
+      "original": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 321.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 253.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 321.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 253.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "edit-testimonials",
+      "width": 768,
+      "original": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 321.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 253.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 485.328125,
+            "height": 40,
+            "font": "\"Playfair Display\", serif",
+            "size": "40px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 740,
+            "height": 85,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 740,
+            "height": 321.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -768,
+            "y": 0,
+            "width": 280,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 113,
+            "width": 485.328125,
+            "height": 253.546875,
+            "font": "Inter, sans-serif",
+            "size": "14px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691200
+      }
+    },
+    {
+      "page": "index",
+      "width": 390,
+      "original": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 168,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 190,
+            "width": 362,
+            "height": 482,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 190,
+            "width": 362,
+            "height": 110,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Dashboard",
+        "images": [],
+        "rows": 0,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 168,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 190,
+            "width": 362,
+            "height": 482,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 190,
+            "width": 362,
+            "height": 110,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    },
+    {
+      "page": "products",
+      "width": 390,
+      "original": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Products",
+        "images": [],
+        "rows": 12,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(33, 37, 41)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 359844
+      }
+    },
+    {
+      "page": "collection",
+      "width": 390,
+      "original": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Collections",
+        "images": [],
+        "rows": 13,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 359844
+      }
+    },
+    {
+      "page": "gallery",
+      "width": 390,
+      "original": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 362,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 362,
+            "height": 648.515625,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 362,
+            "height": 648.515625,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Gallery",
+        "images": [],
+        "rows": 0,
+        "inputs": 1,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 362,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 362,
+            "height": 648.515625,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 362,
+            "height": 648.515625,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    },
+    {
+      "page": "testimonials",
+      "width": 390,
+      "original": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "react": {
+        "heading": "Testimonials",
+        "images": [],
+        "rows": 8,
+        "inputs": 0,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 95.5,
+            "width": 354,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 139.5,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": null,
+          ".admin-table": {
+            "x": 14,
+            "y": 161.5,
+            "width": 354,
+            "height": 766,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          }
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 359844
+      }
+    },
+    {
+      "page": "profile",
+      "width": 390,
+      "original": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 362,
+            "height": 723.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 362,
+            "height": 339.53125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Profile",
+        "images": [],
+        "rows": 0,
+        "inputs": 5,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 362,
+            "height": 723.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 362,
+            "height": 339.53125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    },
+    {
+      "page": "login",
+      "width": 390,
+      "original": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 61,
+            "y": 354.34375,
+            "width": 268,
+            "height": 26,
+            "font": "\"Playfair Display\", serif",
+            "size": "26px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 47,
+            "y": 252.140625,
+            "width": 296,
+            "height": 395.703125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Welcome Back",
+        "images": [],
+        "rows": 0,
+        "inputs": 3,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 61,
+            "y": 354.34375,
+            "width": 268,
+            "height": 26,
+            "font": "\"Playfair Display\", serif",
+            "size": "26px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": null,
+          ".dash-detail-inner": null,
+          ".login-outer": {
+            "x": 47,
+            "y": 252.140625,
+            "width": 296,
+            "height": 395.703125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".navbar": null,
+          ".detail-inner": null,
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    },
+    {
+      "page": "add-product",
+      "width": 390,
+      "original": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1709.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1316,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1709.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1316,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691802
+      }
+    },
+    {
+      "page": "edit-product",
+      "width": 390,
+      "original": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1709.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1316,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Product",
+        "images": [],
+        "rows": 0,
+        "inputs": 16,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 66,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1709.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 88,
+            "width": 354,
+            "height": 1316,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 691802
+      }
+    },
+    {
+      "page": "add-collection",
+      "width": 390,
+      "original": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 1005.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 612,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 1005.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 612,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 429750
+      }
+    },
+    {
+      "page": "edit-collection",
+      "width": 390,
+      "original": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 1005.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 612,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Collection",
+        "images": [],
+        "rows": 0,
+        "inputs": 8,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 228,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 354,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 1005.4375,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -382,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 354,
+            "height": 612,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 429750
+      }
+    },
+    {
+      "page": "add-testimonials",
+      "width": 390,
+      "original": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 707.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 308,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Add Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 707.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 308,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    },
+    {
+      "page": "edit-testimonials",
+      "width": 390,
+      "original": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 707.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 308,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "react": {
+        "heading": "Edit Testimonial",
+        "images": [],
+        "rows": 0,
+        "inputs": 4,
+        "overflow": false,
+        "layout": {
+          "h1": {
+            "x": 14,
+            "y": 22,
+            "width": 233.328125,
+            "height": 24,
+            "font": "\"Playfair Display\", serif",
+            "size": "24px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".main-header": {
+            "x": 14,
+            "y": 14,
+            "width": 362,
+            "height": 84,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".dash-detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 707.03125,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          ".login-outer": null,
+          ".navbar": {
+            "x": -390,
+            "y": 0,
+            "width": 260,
+            "height": 900,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".detail-inner": {
+            "x": 14,
+            "y": 106,
+            "width": 362,
+            "height": 308,
+            "font": "Inter, sans-serif",
+            "size": "12px",
+            "color": "rgb(17, 17, 17)",
+            "background": "rgb(255, 255, 255)"
+          },
+          ".admin-table": null
+        }
+      },
+      "match": true,
+      "pixelComparison": {
+        "sameSize": true,
+        "differentPixelsAbove20": 0,
+        "totalPixels": 351000
+      }
+    }
+  ],
+  "errors": []
+}
